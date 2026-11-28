@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Banco Horizonte - Banca Múltiple de la República Dominicana. Cuentas, tarjetas, préstamos, inversiones y banca en línea.">
+  <title>Banco Horizonte | Tu Futuro Financiero en República Dominicana</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo-horizonte.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/menus.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR DE SEGMENTOS -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <nav class="segment-nav" aria-label="Segmentos bancarios">
+        <a href="#personal" class="segment-link active" data-segment="personal">Personal</a>
+        <a href="#empresarial" class="segment-link" data-segment="empresarial">Empresarial</a>
+        <a href="#preferente" class="segment-link" data-segment="preferente">Horizonte Preferente</a>
+      </nav>
+      <div class="utility-links">
+        <span class="fx-ticker" id="header-fx-ticker">USD Compra: RD$ 59.85 | Venta: RD$ 60.45</span>
+        <a href="#sucursales" data-view="sucursales">Sucursales y Cajeros</a>
+        <a href="#contacto" data-view="contacto">Atención al Cliente</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ENCABEZADO PRINCIPAL Y MEGA-MENÚ CSS -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" id="logo-home" aria-label="Inicio Banco Horizonte">
+        <img src="assets/logo-horizonte.svg" alt="Isotipo Banco Horizonte" width="38" height="38">
+        <div class="brand-text">
+          <span class="brand-name">BANCO HORIZONTE</span>
+          <span class="brand-tagline">Banca Múltiple</span>
+        </div>
+      </a>
+
+      <!-- Toggle Hamburguesa Solo CSS / Accesible -->
+      <input type="checkbox" id="mobile-menu-toggle" class="mobile-menu-checkbox" aria-hidden="true">
+      <label for="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- NAVEGACIÓN PRINCIPAL CON MEGA-MENÚS -->
+      <nav class="primary-nav" aria-label="Menú principal de productos">
+        <ul class="nav-list">
+          
+          <!-- MENÚ 1: CUENTAS -->
+          <li class="nav-item has-megamenu">
+            <a href="#cuentas" class="nav-link">Cuentas <span class="chevron">▾</span></a>
+            <div class="mega-menu">
+              <div class="container mega-menu-grid">
+                <div class="mega-col">
+                  <h4>Cuentas de Ahorro</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/ahorro-clasico" data-product="ahorro-clasico">
+                        <strong>Cuenta de Ahorro Clásica</strong>
+                        <span>Disponibilidad inmediata en pesos dominicanos sin monto mínimo alto.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/ahorro-dolares" data-product="ahorro-dolares">
+                        <strong>Cuenta de Ahorro en Dólares (USD)</strong>
+                        <span>Protege tu capital en divisa estadounidense con tarjeta de débito internacional.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/ahorro-meta" data-product="ahorro-meta">
+                        <strong>Ahorro Meta Programado</strong>
+                        <span>Tasa escalonada hasta 4.75% anual para tus proyectos personales.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4>Cuentas Corrientes y Nómina</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/cuenta-corriente" data-product="cuenta-corriente">
+                        <strong>Cuenta Corriente Horizonte</strong>
+                        <span>Gestión con chequera, sobregiro autorizado y pagos ACH instantáneos.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/cuenta-nomina" data-product="cuenta-nomina">
+                        <strong>Cuenta Nómina Cero Costo</strong>
+                        <span>Exoneración de comisiones por mantenimiento y transferencias LBTR.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-highlight">
+                  <span class="badge-gold">100% Digital</span>
+                  <h5>Abre tu cuenta en 5 minutos</h5>
+                  <p>Solo necesitas tu cédula de identidad dominicana vigente y validación biométrica.</p>
+                  <button type="button" class="btn btn-primary btn-sm" data-product="ahorro-clasico">Solicitar ahora</button>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- MENÚ 2: TARJETAS -->
+          <li class="nav-item has-megamenu">
+            <a href="#tarjetas" class="nav-link">Tarjetas <span class="chevron">▾</span></a>
+            <div class="mega-menu">
+              <div class="container mega-menu-grid">
+                <div class="mega-col">
+                  <h4>Tarjetas de Crédito</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/tc-clasica" data-product="tc-clasica">
+                        <strong>Visa Horizonte Clásica</strong>
+                        <span>Ideal para iniciar historial crediticio con doble saldo en pesos y dólares.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/tc-gold" data-product="tc-gold">
+                        <strong>Mastercard Gold Horizonte</strong>
+                        <span>Acumula 1.5 Puntos Horizonte por cada RD$100 consumidos en supermercados.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/tc-infinite" data-product="tc-infinite">
+                        <strong>Visa Infinite Black</strong>
+                        <span>Acceso ilimitado a salas VIP Priority Pass y seguro médico internacional.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4>Tarjetas de Débito y Prepago</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/td-contactless" data-product="td-contactless">
+                        <strong>Débito Mastercard Contactless</strong>
+                        <span>Pagos sin contacto en comercios locales y compras en línea seguras.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/td-virtual" data-product="td-virtual">
+                        <strong>Tarjeta Virtual Multimoneda</strong>
+                        <span>CVV dinámico desde la app para suscripciones y comercio electrónico.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-highlight">
+                  <span class="badge-gold">Beneficios</span>
+                  <h5>Programa Puntos Horizonte</h5>
+                  <p>Canjea tus puntos directamente como abono al balance de tu tarjeta o boletos aéreos.</p>
+                  <button type="button" class="btn btn-primary btn-sm" data-product="tc-gold">Ver catálogo</button>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- MENÚ 3: PRÉSTAMOS -->
+          <li class="nav-item has-megamenu">
+            <a href="#prestamos" class="nav-link">Préstamos <span class="chevron">▾</span></a>
+            <div class="mega-menu">
+              <div class="container mega-menu-grid">
+                <div class="mega-col">
+                  <h4>Financiamiento Personal</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/prestamo-personal" data-product="prestamo-personal">
+                        <strong>Préstamo Personal Horizonte</strong>
+                        <span>Aprobación en 24 horas hasta RD$ 3,500,000 con plazos de hasta 60 meses.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/prestamo-vehiculo" data-product="prestamo-vehiculo">
+                        <strong>Préstamo de Vehículos Nuevos y Usados</strong>
+                        <span>Financiamiento hasta el 90% del valor con tasa fija hasta por 5 años.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4>Vivienda y Educación</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/prestamo-hipotecario" data-product="prestamo-hipotecario">
+                        <strong>Préstamo Hipotecario Hogar</strong>
+                        <span>Plazos de hasta 20 años para adquisición, construcción o remodelación.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/prestamo-educativo" data-product="prestamo-educativo">
+                        <strong>Crédito Educativo Grado y Postgrado</strong>
+                        <span>Período de gracia de capital mientras cursas tus estudios universitarios.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-highlight">
+                  <span class="badge-gold">Herramienta</span>
+                  <h5>Calcula tu cuota mensual</h5>
+                  <p>Simula el monto, plazo y tasa antes de formalizar tu solicitud en línea.</p>
+                  <a href="#simulador" class="btn btn-primary btn-sm">Ir al simulador</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- MENÚ 4: INVERSIONES -->
+          <li class="nav-item has-megamenu">
+            <a href="#inversiones" class="nav-link">Inversiones <span class="chevron">▾</span></a>
+            <div class="mega-menu">
+              <div class="container mega-menu-grid">
+                <div class="mega-col">
+                  <h4>Instrumentos a Plazo</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/certificado-financiero" data-product="certificado-financiero">
+                        <strong>Certificado Financiero en Pesos</strong>
+                        <span>Rendimiento competitivo desde RD$ 10,000 con pago de intereses mensual.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/certificado-usd" data-product="certificado-usd">
+                        <strong>Certificado de Depósito en Dólares</strong>
+                        <span>Plazos flexibles de 90, 180 y 360 días con respaldo institucional sólido.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4>Mercado de Valores</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/puesto-bolsa" data-product="puesto-bolsa">
+                        <strong>Horizonte Puesto de Bolsa</strong>
+                        <span>Acceso a bonos del Ministerio de Hacienda, Banco Central y fideicomisos.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-highlight">
+                  <span class="badge-gold">Rentabilidad</span>
+                  <h5>Tasa hasta 9.25% anual</h5>
+                  <p>Invierte de forma digital desde tu cuenta de ahorros sin visitar una sucursal.</p>
+                  <button type="button" class="btn btn-primary btn-sm" data-product="certificado-financiero">Invertir hoy</button>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- MENÚ 5: SEGUROS -->
+          <li class="nav-item has-megamenu">
+            <a href="#seguros" class="nav-link">Seguros <span class="chevron">▾</span></a>
+            <div class="mega-menu">
+              <div class="container mega-menu-grid">
+                <div class="mega-col">
+                  <h4>Protección Patrimonial y Personal</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/seguro-vehiculo" data-product="seguro-vehiculo">
+                        <strong>Seguro Full Vehículos de Motor</strong>
+                        <span>Asistencia vial 24/7 en todo el territorio nacional y vehículo sustituto.</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#producto/seguro-vida" data-product="seguro-vida">
+                        <strong>Seguro de Vida y Protección Familiar</strong>
+                        <span>Cobertura integral ante fallecimiento, incapacidad y enfermedades graves.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-col">
+                  <h4>Protección Financiera</h4>
+                  <ul>
+                    <li>
+                      <a href="#producto/seguro-fraude" data-product="seguro-fraude">
+                        <strong>Protección Tarjetas y Fraude Digital</strong>
+                        <span>Respaldo ante clonación, robo en cajeros y compras no autorizadas.</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mega-highlight">
+                  <span class="badge-gold">Tranquilidad</span>
+                  <h5>Cotiza tu póliza en línea</h5>
+                  <p>Débito automático mensual sin recargos por financiamiento de prima.</p>
+                  <button type="button" class="btn btn-primary btn-sm" data-product="seguro-vehiculo">Cotizar seguro</button>
+                </div>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </nav>
+
+      <!-- BOTÓN BANCA EN LÍNEA -->
+      <div class="header-actions">
+        <button type="button" class="btn btn-accent" id="open-login-modal">
+          <span class="lock-icon">🔒</span> TuBanco en Línea
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL DINÁMICO -->
+  <main id="main-content">
+    
+    <!-- VISTA INICIO (HOME) -->
+    <div id="home-view">
+      
+      <!-- HERO CARRUSEL PROMOCIONAL -->
+      <section class="hero-carousel" aria-label="Promociones principales">
+        <div class="slides-wrapper" id="slides-wrapper">
+          
+          <!-- Slide 1 -->
+          <article class="hero-slide active">
+            <div class="container hero-grid">
+              <div class="hero-copy">
+                <span class="hero-eyebrow">Feria de Movilidad Horizonte 2026</span>
+                <h1>Estrena el vehículo que impulsará tu próximo destino</h1>
+                <p>Obtén aprobación digital inmediata con tasas preferenciales fijas desde <strong>11.95% anual</strong> y hasta 90% de financiamiento.</p>
+                <div class="hero-cta-group">
+                  <button type="button" class="btn btn-accent btn-lg" data-product="prestamo-vehiculo">Solicitar Préstamo</button>
+                  <a href="#simulador" class="btn btn-outline-light btn-lg">Simular Cuota</a>
+                </div>
+              </div>
+              <div class="hero-card-visual">
+                <div class="promo-glass-card">
+                  <div class="promo-stat">
+                    <span>Tasa Fija desde</span>
+                    <strong>11.95%</strong>
+                    <small>Hasta 60 meses para pagar</small>
+                  </div>
+                  <hr>
+                  <ul class="promo-checklist">
+                    <li>✓ Precalificación en 3 minutos</li>
+                    <li>✓ Seguro Full con tarifa corporativa</li>
+                    <li>✓ Abonos a capital sin penalidad</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="hero-slide">
+            <div class="container hero-grid">
+              <div class="hero-copy">
+                <span class="hero-eyebrow">Banca Digital Sin Filas</span>
+                <h1>Tu dinero disponible 24/7 con transferencias instantáneas</h1>
+                <p>Realiza pagos al instante vía LBTR, Pagos al Instante BCRD y gestiona tus límites de seguridad desde la App Banco Horizonte.</p>
+                <div class="hero-cta-group">
+                  <button type="button" class="btn btn-accent btn-lg" data-product="ahorro-clasico">Abrir Cuenta Digital</button>
+                  <button type="button" class="btn btn-outline-light btn-lg" id="hero-login-trigger">Ingresar a TuBanco</button>
+                </div>
+              </div>
+              <div class="hero-card-visual">
+                <div class="promo-glass-card">
+                  <div class="promo-stat">
+                    <span>Comisión mantenimiento</span>
+                    <strong>RD$ 0.00</strong>
+                    <small>En cuentas digitales activas</small>
+                  </div>
+                  <hr>
+                  <ul class="promo-checklist">
+                    <li>✓ Token digital integrado</li>
+                    <li>✓ Alertas push por cada transacción</li>
+                    <li>✓ Retiros sin tarjeta en red de cajeros</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3 -->
+          <article class="hero-slide">
+            <div class="container hero-grid">
+              <div class="hero-copy">
+                <span class="hero-eyebrow">Inversiones Inteligentes</span>
+                <h1>Haz crecer tus ahorros con Certificados Financieros</h1>
+                <p>Invierte desde RD$ 10,000 con tasas garantizadas de hasta <strong>9.25% anual</strong> y recibe tus rendimientos mensualmente en tu cuenta.</p>
+                <div class="hero-cta-group">
+                  <button type="button" class="btn btn-accent btn-lg" data-product="certificado-financiero">Conocer Tasas</button>
+                  <a href="#calculadoras" class="btn btn-outline-light btn-lg">Calcular Rendimiento</a>
+                </div>
+              </div>
+              <div class="hero-card-visual">
+                <div class="promo-glass-card">
+                  <div class="promo-stat">
+                    <span>Rendimiento Anual</span>
+                    <strong>Hasta 9.25%</strong>
+                    <small>Plazos de 30 a 720 días</small>
+                  </div>
+                  <hr>
+                  <ul class="promo-checklist">
+                    <li>✓ Apertura 100% en línea</li>
+                    <li>✓ Renovación automática opcional</li>
+                    <li>✓ Respaldo de liquidez inmediata</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Controles Carrusel -->
+        <div class="carousel-controls container">
+          <button type="button" class="carousel-arrow" id="prev-slide" aria-label="Diapositiva anterior">❮</button>
+          <div class="carousel-dots" id="carousel-dots">
+            <button type="button" class="dot active" data-slide="0" aria-label="Ir a diapositiva 1"></button>
+            <button type="button" class="dot" data-slide="1" aria-label="Ir a diapositiva 2"></button>
+            <button type="button" class="dot" data-slide="2" aria-label="Ir a diapositiva 3"></button>
+          </div>
+          <button type="button" class="carousel-arrow" id="next-slide" aria-label="Siguiente diapositiva">❯</button>
+        </div>
+      </section>
+
+      <!-- ACCESOS RÁPIDOS -->
+      <section class="quick-access-strip">
+        <div class="container">
+          <div class="quick-grid">
+            <button type="button" class="quick-card" data-product="ahorro-clasico">
+              <div class="quick-icon">🏦</div>
+              <h3>Abrir Cuenta</h3>
+              <p>Sin visitar sucursal</p>
+            </button>
+            <button type="button" class="quick-card" data-product="tc-gold">
+              <div class="quick-icon">💳</div>
+              <h3>Solicitar Tarjeta</h3>
+              <p>Aprobación rápida</p>
+            </button>
+            <button type="button" class="quick-card" data-product="prestamo-personal">
+              <div class="quick-icon">💰</div>
+              <h3>Préstamos</h3>
+              <p>Cuotas flexibles</p>
+            </button>
+            <button type="button" class="quick-card" data-product="certificado-financiero">
+              <div class="quick-icon">📈</div>
+              <h3>Certificados</h3>
+              <p>Hasta 9.25% anual</p>
+            </button>
+            <a href="#simulador" class="quick-card">
+              <div class="quick-icon">🧮</div>
+              <h3>Calculadoras</h3>
+              <p>Préstamos y divisas</p>
+            </a>
+            <button type="button" class="quick-card" data-view="sucursales">
+              <div class="quick-icon">📍</div>
+              <h3>Sucursales</h3>
+              <p>Red nacional y ATM</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTOS DESTACADOS POR CATEGORÍA -->
+      <section class="featured-products section-pad">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Soluciones a tu medida</span>
+            <h2>Productos Financieros Destacados</h2>
+            <p>Explora nuestro portafolio diseñado para acompañarte en cada etapa de tu crecimiento personal y empresarial.</p>
+          </div>
+
+          <div class="products-grid">
+            <article class="product-card">
+              <div class="product-tag">Cuentas</div>
+              <h3>Cuenta de Ahorro Meta</h3>
+              <p>Organiza tus metas financieras con subcuentas automáticas y tasas de interés escalonadas según tu balance promedio.</p>
+              <ul class="product-specs">
+                <li><strong>Tasa:</strong> Hasta 4.75% anual</li>
+                <li><strong>Apertura:</strong> Desde RD$ 1,000</li>
+              </ul>
+              <button type="button" class="btn btn-outline-primary btn-block" data-product="ahorro-meta">Ver detalles y requisitos</button>
+            </article>
+
+            <article class="product-card">
+              <div class="product-tag">Tarjetas</div>
+              <h3>Mastercard Gold Horizonte</h3>
+              <p>Disfruta de doble saldo en pesos y dólares, programa de lealtad Puntos Horizonte y protección de compras globales.</p>
+              <ul class="product-specs">
+                <li><strong>Recompensas:</strong> 1.5 pts / RD$100</li>
+                <li><strong>Emisión:</strong> Primer año gratis</li>
+              </ul>
+              <button type="button" class="btn btn-outline-primary btn-block" data-product="tc-gold">Ver detalles y requisitos</button>
+            </article>
+
+            <article class="product-card">
+              <div class="product-tag">Financiamiento</div>
+              <h3>Préstamo Hipotecario Hogar</h3>
+              <p>Adquiere tu vivienda propia con asesoría personalizada, financiamiento hasta el 80% y tasas competitivas del mercado.</p>
+              <ul class="product-specs">
+                <li><strong>Plazo máximo:</strong> Hasta 20 años</li>
+                <li><strong>Tasa fija:</strong> Desde 10.90% anual</li>
+              </ul>
+              <button type="button" class="btn btn-outline-primary btn-block" data-product="prestamo-hipotecario">Ver detalles y requisitos</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SIMULADOR DE PRÉSTAMOS Y CONVERSOR DE DIVISAS -->
+      <section class="calculators-section section-pad" id="simulador">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Planificación Transparente</span>
+            <h2>Simuladores Financieros</h2>
+            <p>Calcula tus cuotas estimadas y consulta nuestras tasas oficiales de compra y venta de divisas en tiempo real.</p>
+          </div>
+
+          <div class="calculators-grid" id="calculadoras">
+            
+            <!-- SIMULADOR DE PRÉSTAMO -->
+            <div class="calc-card">
+              <h3>Simulador de Préstamos (RD$)</h3>
+              <form id="loan-calc-form">
+                <div class="form-group">
+                  <label for="loan-type">Tipo de Préstamo</label>
+                  <select id="loan-type">
+                    <option value="14.5" data-max="3500000" data-months="60">Préstamo Personal (14.50% anual)</option>
+                    <option value="11.95" data-max="5000000" data-months="60">Préstamo Vehículo (11.95% anual)</option>
+                    <option value="10.90" data-max="25000000" data-months="240">Préstamo Hipotecario (10.90% anual)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="loan-amount">Monto a Solicitar: <strong id="loan-amount-display">RD$ 500,000</strong></label>
+                  <input type="range" id="loan-amount" min="50000" max="3500000" step="25000" value="500000">
+                </div>
+
+                <div class="form-group">
+                  <label for="loan-months">Plazo en Meses: <strong id="loan-months-display">36 meses</strong></label>
+                  <input type="range" id="loan-months" min="6" max="60" step="6" value="36">
+                </div>
+
+                <div class="calc-result-box">
+                  <div class="result-row">
+                    <span>Cuota Mensual Estimada:</span>
+                    <strong class="result-highlight" id="monthly-payment-result">RD$ 17,210.45</strong>
+                  </div>
+                  <div class="result-meta">
+                    <span>Tasa referencial: <strong id="rate-display">14.50%</strong></span>
+                    <span>Total intereses: <strong id="total-interest-result">RD$ 119,576.20</strong></span>
+                  </div>
+                </div>
+
+                <button type="button" class="btn btn-primary btn-block" data-product="prestamo-personal">Solicitar con estas condiciones</button>
+              </form>
+            </div>
+
+            <!-- TASAS DE CAMBIO Y CONVERSOR -->
+            <div class="calc-card">
+              <h3>Tasas de Cambio y Conversor</h3>
+              <table class="fx-table">
+                <thead>
+                  <tr>
+                    <th>Divisa</th>
+                    <th>Compra (RD$)</th>
+                    <th>Venta (RD$)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>🇺🇸 Dólar Estadounidense (USD)</strong></td>
+                    <td>59.85</td>
+                    <td>60.45</td>
+                  </tr>
+                  <tr>
+                    <td><strong>🇪🇺 Euro (EUR)</strong></td>
+                    <td>63.90</td>
+                    <td>65.50</td>
+                  </tr>
+                  <tr>
+                    <td><strong>🇨🇦 Dólar Canadiense (CAD)</strong></td>
+                    <td>42.80</td>
+                    <td>44.10</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="fx-converter-box">
+                <h4>Calculadora de Conversión</h4>
+                <div class="fx-inputs">
+                  <div class="form-group">
+                    <label for="fx-amount">Monto</label>
+                    <input type="number" id="fx-amount" value="100" min="1">
+                  </div>
+                  <div class="form-group">
+                    <label for="fx-currency">Moneda</label>
+                    <select id="fx-currency">
+                      <option value="USD">USD (Dólares)</option>
+                      <option value="EUR">EUR (Euros)</option>
+                      <option value="CAD">CAD (Dólar Can.)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="fx-operation">Operación</label>
+                    <select id="fx-operation">
+                      <option value="buy">Quiero vender divisa (Compra Banco)</option>
+                      <option value="sell">Quiero comprar divisa (Venta Banco)</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="calc-result-box">
+                  <div class="result-row">
+                    <span>Equivalente en Pesos:</span>
+                    <strong class="result-highlight" id="fx-result">RD$ 5,985.00</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCACIÓN FINANCIERA Y SEGURIDAD -->
+      <section class="security-banner section-pad">
+        <div class="container security-grid">
+          <div>
+            <span class="badge-gold">Seguridad Bancaria</span>
+            <h2>Protegemos tu patrimonio en cada canal digital</h2>
+            <p>Banco Horizonte nunca te solicitará contraseñas, códigos de token ni datos de tus tarjetas por correo electrónico, SMS o llamadas telefónicas.</p>
+            <div class="security-pillars">
+              <div class="pillar">
+                <strong>Autenticación Multifactor</strong>
+                <span>Validación biométrica y token dinámico en cada transferencia a terceros.</span>
+              </div>
+              <div class="pillar">
+                <strong>Monitoreo Antifraude 24/7</strong>
+                <span>Detección inteligente de consumos inusuales con bloqueo preventivo inmediato.</span>
+              </div>
+            </div>
+          </div>
+          <div class="security-box">
+            <h4>Consejos rápidos de ciberseguridad</h4>
+            <ul>
+              <li>Verifica siempre el candado SSL y el dominio oficial <code>bancohorizonte.com.do</code>.</li>
+              <li>Activa las notificaciones instantáneas en tu app móvil.</li>
+              <li>Reporta cualquier actividad sospechosa al <strong>809-555-0190</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- VISTA DINÁMICA DE PRODUCTO O SECCIÓN (OCULTA POR DEFECTO) -->
+    <div id="detail-view" class="detail-view hidden">
+      <div class="container section-pad">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="#inicio" id="back-to-home">← Volver al Inicio</a>
+          <span>/</span>
+          <span id="breadcrumb-category">Productos</span>
+          <span>/</span>
+          <strong id="breadcrumb-title">Detalle</strong>
+        </nav>
+
+        <div id="detail-dynamic-container">
+          <!-- Renderizado dinámicamente vía JS con el contenido completo de cada opción del menú -->
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER INSTITUCIONAL -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-logo footer-logo">
+          <img src="assets/logo-horizonte.svg" alt="Banco Horizonte" width="34" height="34">
+          <div class="brand-text">
+            <span class="brand-name">BANCO HORIZONTE</span>
+            <span class="brand-tagline">Banca Múltiple</span>
+          </div>
+        </div>
+        <p>Entidad de Intermediación Financiera autorizada y supervisada por la Superintendencia de Bancos de la República Dominicana.</p>
+        <p class="footer-contact">
+          <strong>Centro de Contacto 24/7:</strong> 809-555-0190<br>
+          <strong>Interior sin cargos:</strong> 1-809-200-0190<br>
+          <strong>Sede Principal:</strong> Av. Winston Churchill, Santo Domingo, R.D.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="#producto/ahorro-clasico" data-product="ahorro-clasico">Cuentas de Ahorro</a></li>
+          <li><a href="#producto/tc-gold" data-product="tc-gold">Tarjetas de Crédito</a></li>
+          <li><a href="#producto/prestamo-personal" data-product="prestamo-personal">Préstamos Personales</a></li>
+          <li><a href="#producto/prestamo-hipotecario" data-product="prestamo-hipotecario">Préstamos Hipotecarios</a></li>
+          <li><a href="#producto/certificado-financiero" data-product="certificado-financiero">Certificados Financieros</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Canales y Servicios</h4>
+        <ul>
+          <li><a href="#tubanco" id="footer-login-trigger">TuBanco en Línea</a></li>
+          <li><a href="#simulador">Simulador de Préstamos</a></li>
+          <li><a href="#sucursales" data-view="sucursales">Red de Sucursales y ATM</a></li>
+          <li><a href="#contacto" data-view="contacto">Reclamaciones y ProUsuario</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Transparencia</h4>
+        <ul>
+          <li><a href="#tarifario" data-view="tarifario">Tarifario de Productos y Servicios</a></li>
+          <li><a href="#estados" data-view="estados">Estados Financieros Auditados</a></li>
+          <li><a href="#gobierno" data-view="gobierno">Gobierno Corporativo</a></li>
+          <li><a href="#seguridad" data-view="seguridad">Políticas de Privacidad y Seguridad</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Banco Horizonte, S.A. - Banco Múltiple. Todos los derechos reservados. Proyecto académico original de arquitectura web bancaria.</p>
+        <div class="reg-badges">
+          <span>Supervisado por SB</span>
+          <span>•</span>
+          <span>Miembro ABA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE ACCESO A BANCA EN LÍNEA (TUBANCO) -->
+  <div class="modal-backdrop hidden" id="login-modal" role="dialog" aria-modal="true" aria-labelledby="modal-login-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="close-login-modal" aria-label="Cerrar ventana">✕</button>
+      
+      <div class="modal-header">
+        <img src="assets/logo-horizonte.svg" alt="Logo Banco Horizonte" width="36" height="36">
+        <h3 id="modal-login-title">TuBanco en Línea</h3>
+        <p>Ingresa tus credenciales para acceder a tus productos</p>
+      </div>
+
+      <form id="online-banking-form">
+        <div class="form-group">
+          <label for="banking-user">Usuario o Cédula</label>
+          <input type="text" id="banking-user" placeholder="Ej. 00112345678" required autocomplete="off">
+        </div>
+
+        <div class="form-group">
+          <label for="banking-pass">Contraseña</label>
+          <input type="password" id="banking-pass" placeholder="••••••••" required readonly>
+          <small class="helper-text">Usa el teclado virtual de seguridad para ingresar tu clave numérica (demo):</small>
+        </div>
+
+        <!-- Teclado Virtual Aleatorio -->
+        <div class="virtual-keypad" id="virtual-keypad" aria-label="Teclado numérico de seguridad"></div>
+
+        <div id="login-feedback" class="feedback-msg hidden"></div>
+
+        <button type="submit" class="btn btn-primary btn-block">Iniciar Sesión Segura</button>
+      </form>
+
+      <div class="modal-footer-links">
+        <a href="#registro" id="demo-register-link">¿Usuario nuevo? Afíliate aquí</a>
+        <a href="#recuperar" id="demo-recover-link">Olvidé mi contraseña</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS MODULARES -->
+  <script src="js/data.js"></script>
+  <script src="js/calculators.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

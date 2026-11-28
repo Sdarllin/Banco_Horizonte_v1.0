@@ -1,0 +1,337 @@
+/* ==========================================================================
+   ARQUITECTURA DE MENÚS Y MEGA-MENÚS DESPLEGABLES CON CSS PURO (:hover / :focus-within)
+   ========================================================================== */
+
+/* 1. Barra Superior de Segmentos */
+.top-utility-bar {
+  background-color: var(--primary-navy);
+  color: #E2E8F0;
+  font-size: 0.82rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.top-utility-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 38px;
+}
+
+.segment-nav {
+  display: flex;
+  height: 38px;
+}
+
+.segment-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 16px;
+  font-weight: 600;
+  color: #CBD5E1;
+  border-bottom: 3px solid transparent;
+  transition: var(--transition);
+}
+
+.segment-link:hover,
+.segment-link.active {
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.07);
+  border-bottom-color: var(--accent-gold);
+}
+
+.utility-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.fx-ticker {
+  background-color: rgba(212, 154, 42, 0.18);
+  color: #FCD34D;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.utility-links a:hover {
+  color: var(--accent-gold);
+}
+
+/* 2. Encabezado Principal Sticky */
+.main-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--bg-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-name {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--primary-navy);
+}
+
+.brand-tagline {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: var(--accent-gold-hover);
+}
+
+/* 3. Lista de Navegación Principal */
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-item {
+  position: static; /* Permite que el mega-menú ocupe el ancho completo */
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 26px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary-navy);
+  border-bottom: 3px solid transparent;
+  transition: var(--transition);
+}
+
+.nav-item:hover .nav-link,
+.nav-item:focus-within .nav-link {
+  color: var(--primary-blue);
+  border-bottom-color: var(--accent-gold);
+}
+
+.chevron {
+  font-size: 0.75rem;
+  transition: transform 0.25s ease;
+}
+
+.nav-item:hover .chevron,
+.nav-item:focus-within .chevron {
+  transform: rotate(180deg);
+}
+
+/* 4. Mega-Menú Desplegable Controlado por CSS */
+.mega-menu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  background-color: var(--bg-white);
+  border-top: 1px solid var(--border-color);
+  box-shadow: var(--shadow-lg);
+  padding: 32px 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+  z-index: 999;
+}
+
+.nav-item.has-megamenu:hover .mega-menu,
+.nav-item.has-megamenu:focus-within .mega-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.mega-menu-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1.2fr 0.9fr;
+  gap: 32px;
+}
+
+.mega-col h4 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--accent-gold-hover);
+  margin-bottom: 14px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.mega-col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mega-col ul li a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.mega-col ul li a:hover {
+  background-color: var(--bg-light);
+  transform: translateX(4px);
+}
+
+.mega-col ul li a strong {
+  display: block;
+  color: var(--primary-navy);
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.mega-col ul li a span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* Tarjeta lateral destacada dentro del Mega-Menú */
+.mega-highlight {
+  background: linear-gradient(145deg, var(--primary-navy), var(--primary-blue));
+  color: #FFFFFF;
+  padding: 24px;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.badge-gold {
+  display: inline-block;
+  background-color: var(--accent-gold);
+  color: var(--primary-navy);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 99px;
+  margin-bottom: 12px;
+}
+
+.mega-highlight h5 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.mega-highlight p {
+  font-size: 0.86rem;
+  color: #CBD5E1;
+  margin-bottom: 18px;
+}
+
+/* 5. Menú Responsivo con Checkbox Hack CSS */
+.mobile-menu-checkbox {
+  display: none;
+}
+
+.mobile-menu-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.mobile-menu-btn span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: var(--primary-navy);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+
+@media (max-width: 980px) {
+  .utility-links {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+    order: 3;
+  }
+
+  .header-actions {
+    order: 2;
+    margin-left: auto;
+    margin-right: 16px;
+  }
+
+  .primary-nav {
+    position: fixed;
+    top: 114px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--bg-white);
+    overflow-y: auto;
+    padding: 20px;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .mobile-menu-checkbox:checked ~ .primary-nav {
+    transform: translateX(0);
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .nav-link {
+    padding: 14px 8px;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .mega-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    padding: 12px 0 20px 12px;
+    display: none;
+  }
+
+  .nav-item.has-megamenu:hover .mega-menu,
+  .nav-item.has-megamenu:focus-within .mega-menu {
+    display: block;
+  }
+
+  .mega-menu-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
