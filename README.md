@@ -1,10 +1,10 @@
-# 🏦 Banco Horizonte — Portal Institucional de Banca Múltiple (RD)
+# Banco Horizonte — Portal Institucional de Banca Múltiple (RD)
 
 Portal web institucional original diseñado bajo los estándares de arquitectura de la **Banca Múltiple de la República Dominicana**, tomando como referencia estructural los portales financieros modernos (como Banreservas, Banco Popular y Banco BHD), pero creado desde cero con identidad visual, paleta cromática y contenido 100 % originales.
 
 ---
 
-## 🎯 Objetivo del Proyecto
+## Objetivo del Proyecto
 
 Diseñar y desarrollar una interfaz bancaria completa que demuestre:
 1. **Arquitectura de información financiera** clara, jerárquica y orientada al usuario.
@@ -14,7 +14,7 @@ Diseñar y desarrollar una interfaz bancaria completa que demuestre:
 
 ---
 
-## 📁 Estructura de Archivos y Enlaces
+## Estructura de Archivos y Enlaces
 
 El proyecto está organizado de manera modular separando responsabilidades entre marcado, hojas de estilo, lógica de negocio y recursos gráficos:
 
@@ -36,7 +36,7 @@ banco-horizonte/
 
 ---
 
-## 🧩 Arquitectura y Funcionalidades Principales
+## Arquitectura y Funcionalidades Principales
 
 ### 1. Sistema de Navegación y Mega-Menús con CSS (`css/menus.css`)
 * **Barra Superior de Segmentos:** Permite alternar entre los perfiles *Personal*, *Empresarial* y *Horizonte Preferente*, actualizando dinámicamente la barra informativa superior.
@@ -60,7 +60,7 @@ Al hacer clic en cualquiera de las **20 opciones de productos** o en las **6 sec
 
 ---
 
-## 🚀 Cómo Ejecutar o Publicar el Proyecto
+## Cómo Ejecutar o Publicar el Proyecto
 
 ### Ejecución Local
 1. Descarga o descomprime la carpeta `banco-horizonte/`.
@@ -72,6 +72,6 @@ Al hacer clic en cualquiera de las **20 opciones de productos** o en las **6 sec
 
 ---
 
-## 📋 Nota Académica
+## Nota Académica
 
 Este sitio web es un producto **100 % original** desarrollado con fines educativos para demostrar el diseño de arquitectura web bancaria, maquetación modular en HTML5/CSS3 y programación interactiva en JavaScript Vanilla. La entidad **Banco Horizonte, S.A.** es ficticia y sus tasas se muestran únicamente con carácter ilustrativo.
