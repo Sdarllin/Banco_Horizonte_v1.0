@@ -22,9 +22,9 @@ banco-horizonte/
 │   └── components.css         # Carrusel hero, accesos rápidos, calculadoras, vista detalle y modal
 └── js/
     ├── data.js                # Base de datos con los textos, beneficios y requisitos por opción de menú
-    ├── calculators.js         # Simulador de préstamos (amortización francesa) y conversor de divisas
-    └── app.js                 # Controlador del carrusel, enrutador dinámico de vistas y teclado virtual
-
+        ├── calculators.js         # Simulador de préstamos (amortización francesa) y conversor de divisas
+            └── app.js                 # Controlador del carrusel, enrutador dinámico de vistas y teclado virtual
+            
 # Arquitectura y Funcionalidades Principales
 
 1. Sistema de Navegación y Mega-Menús con CSS (`css/menus.css`)
